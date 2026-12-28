@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:texnova="https://github.com/texnova-app/downloads/ns/feed" version="2.0">
+  <channel>
+    <texnova:feedSerial>20261226001603</texnova:feedSerial>
+    <title>TeXNova for Windows</title>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: WVh64OS9GXYE0l5JuMvFxzDXuTM0L3G/MREe82lAXhL1RceA8vG4/jrTR2ay++j964PVMxJWg/hzIVhkaUPrCQ==
+length: 506
+-->
