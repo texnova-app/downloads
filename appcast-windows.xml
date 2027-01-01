@@ -1,11 +1,86 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:texnova="https://github.com/texnova-app/downloads/ns/feed" version="2.0">
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:texnova="https://github.com/texnova-app/downloads/ns/feed" version="2.0">
   <channel>
-    <texnova:feedSerial>20261226001603</texnova:feedSerial>
+    <texnova:feedSerial>20270101131042</texnova:feedSerial>
     <title>TeXNova for Windows</title>
+    <item>
+      <title>TeXNova 1.0.1</title>
+      <pubDate>Fri, 01 Jan 2027 13:10:42 +0000</pubDate>
+      <sparkle:version>1.0.1</sparkle:version>
+      <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+      <description>修正 1.0.0 的錯誤，並加上起始頁。1.0.0 的文件、研究專案、設定和授權都可以直接使用。This version mends errors of 1.0.0 and adds a start page. Documents, research projects, settings and licenses of 1.0.0 work as they are.
+
+新增與改變：
+
+- 起始頁：按 Ctrl+W 關掉文件後，會顯示「新增」、範本、「打開」和最近使用的項目，不再關掉整個 App。
+- 打開 TeXNova 時，會回到上次的文件。
+- 更新 TeXNova 時，安裝視窗會說明每一步在做什麼。
+
+修正：
+
+- 連續修改時，少數字型的某個字可能從 PDF 消失。
+- 重複使用的內容（表單），修改後可能顯示舊內容或空白。
+- 在 PDF 按 Page Down 或 Page Up，會略過頁面的一部分。
+- 輸入 `refs.bib` 儲存時，檔名變成 `refs.bib.tex`；`.bst`、`.sty`、`.cls` 也一樣。
+- 先寫 `\bibliography`、之後才加入 .bib 檔案（或用 `filecontents` 產生）時，引用一直是 [?]。
+- 沒有內容的文件顯示「排版失敗」。
+- 沒改過的新文件，關閉時仍問要不要儲存。
+- 打開章節時，主檔被其他程式修改，PDF 沒有更新。
+- 少了章節檔時，仍顯示 PDF 已是最新。
+- 未定義的引用，警告指到錯誤的行。
+- 用規則運算式尋找時，`^` 找不到行首。
+- pdfLaTeX 的 `px` 單位、段落各行的高度設定，以及 `\special{pdf:…}` 沒有作用。
+- 16 位元的 PNG 圖片被減為 8 位元。
+- `\pdffilemoddate` 沒有給出主檔和 `\input`、`\include` 檔案的存檔日期。
+- 電腦日期曾經設得太晚，改正後付費授權仍可能被鎖住。
+- 視窗很窄時，功能表列右邊被切掉。
+- 錯誤說明、資源庫、鍵盤操作和 26 種介面語言的許多小錯誤。
+
+已知限制和 1.0.0 相同，另外新發現：
+
+- pdfLaTeX 的 `\pdfimageapplygamma=1` 沒有作用。
+- XeLaTeX 使用每色 16 位元的 PNG 時：透明度只有 8 位元，不使用檔案裡的亮度（gamma）設定，也不能指定輸出 PDF 1.4。
+- 從外面把 .bib 或 .bst 放進資料夾後，要再改一個字或按「完整重排」，PDF 才會更新。
+
+English:
+
+New and changed:
+
+- Start page: after Ctrl+W closes the document, the window shows New, templates, Open and your recent items; the app no longer closes with it.
+- TeXNova opens your last document again when it starts.
+- During an update, the setup window says what each step is doing.
+
+Fixed:
+
+- With a few fonts, a character could disappear from the PDF while a document was being edited.
+- Material that is used again (forms) could show old content, or none, after an edit.
+- Page Down and Page Up in the PDF skipped a part of a page.
+- A document saved as `refs.bib` became `refs.bib.tex`; the same with `.bst`, `.sty` and `.cls`.
+- When `\bibliography` was written first and the .bib file came later (or from `filecontents`), citations stayed [?].
+- A document without content showed “Typesetting failed”.
+- Closing a new document that was never changed asked whether to save it.
+- With a chapter open, a change that another program made to the main file did not reach the PDF.
+- When a chapter file was missing, the PDF was still called up to date.
+- The warning about an undefined reference led to the wrong line.
+- In a search with regular expressions, `^` did not find the start of a line.
+- pdfLaTeX: the unit `px`, the settings for the height of a paragraph’s lines, and `\special{pdf:…}` had no effect.
+- PNG pictures with 16 bits per channel were reduced to 8 bits.
+- `\pdffilemoddate` did not give the saved date of the main file and of files named in `\input` and `\include`.
+- A paid license could stay locked after the computer’s date had been set too late and was put right.
+- In a very narrow window, the right end of the menu bar was cut off.
+- Many small errors in error explanations, the Library, keyboard use and the 26 interface languages.
+
+Known limits are those of 1.0.0, and these found since:
+
+- pdfLaTeX: `\pdfimageapplygamma=1` has no effect.
+- XeLaTeX, PNG pictures with 16 bits per channel: transparency has 8 bits, a brightness (gamma) stored in the file is not used, and a request for PDF 1.4 is not followed.
+- After you put a .bib or .bst file into the folder from outside, change a character or choose Retypeset All to bring the PDF up to date.</description>
+      <enclosure url="https://github.com/texnova-app/downloads/releases/download/windows-v1.0.1/TeXNova-1.0.1-Windows-x64-Setup.exe" length="224578560" type="application/octet-stream" sparkle:edSignature="3kYqNDYU4dFg+tX/9TVSMy90NhEQ9eQ8umLC5noFWVSy0g0TiBH9G10mrKy3gqShvjxmD0IZFqZ1zBEvSSTAAw=="></enclosure>
+      <texnova:feedSerial>20270101131042</texnova:feedSerial>
+    </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WVh64OS9GXYE0l5JuMvFxzDXuTM0L3G/MREe82lAXhL1RceA8vG4/jrTR2ay++j964PVMxJWg/hzIVhkaUPrCQ==
-length: 506
+edSignature: vc9oC7NSH2GokMtZsjgzBefHkO/0fkGr9UX/hTrt/mk8KFyDnGivAs//yJPPRpAWSrWSb/5+1m5vCoEcygvnAg==
+length: 5570
 -->
